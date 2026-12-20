@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://www.netbeans.org/ns/project/1">
+    <type>org.netbeans.modules.ant.freeform</type>
+    <configuration>
+        <general-data xmlns="http://www.netbeans.org/ns/freeform-project/1">
+            <name>NOVA ATM Simulator</name>
+            <folders>
+                <source-folder><label>Source Packages</label><type>java</type><location>src</location></source-folder>
+                <build-folder><location>build</location></build-folder>
+                <build-folder><location>dist</location></build-folder>
+            </folders>
+            <ide-actions>
+                <action name="build"><target>jar</target></action>
+                <action name="clean"><target>clean</target></action>
+                <action name="rebuild"><target>clean</target><target>jar</target></action>
+                <action name="run"><target>run</target></action>
+                <action name="run.single"><target>run</target><context><property>main.class</property><folder>src</folder><pattern>\.java$</pattern><format>java-name</format><arity><one-file-only/></arity></context></action>
+            </ide-actions>
+            <export><type>jar</type><location>dist/NOVA_ATM.jar</location><build-target>jar</build-target><clean-target>clean</clean-target></export>
+            <view><items><source-folder style="packages"><label>Source Packages</label><location>src</location></source-folder><source-file><location>build.xml</location></source-file><source-file><location>README.txt</location></source-file></items><context-menu><ide-action name="build"/><ide-action name="rebuild"/><ide-action name="clean"/><separator/><ide-action name="run"/></context-menu></view>
+        </general-data>
+        <java-data xmlns="http://www.netbeans.org/ns/freeform-project-java/4">
+            <compilation-unit><package-root>src</package-root><built-to>build/classes</built-to><built-to>dist/NOVA_ATM.jar</built-to><source-level>1.8</source-level></compilation-unit>
+        </java-data>
+    </configuration>
+</project>

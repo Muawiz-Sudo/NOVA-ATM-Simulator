@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="NOVA_ATM" default="jar" basedir=".">
+    <property name="main.class" value="Main"/>
+    <target name="compile">
+        <mkdir dir="build/classes"/>
+        <javac srcdir="src" destdir="build/classes" source="1.8" target="1.8" encoding="UTF-8" includeantruntime="false" debug="true"/>
+    </target>
+    <target name="jar" depends="compile">
+        <mkdir dir="dist"/>
+        <jar destfile="dist/NOVA_ATM.jar" basedir="build/classes">
+            <manifest><attribute name="Main-Class" value="Main"/></manifest>
+        </jar>
+    </target>
+    <target name="run" depends="compile">
+        <java classname="${main.class}" classpath="build/classes" fork="true" failonerror="true"/>
+    </target>
+    <target name="clean"><delete dir="build"/><delete dir="dist"/></target>
+</project>
